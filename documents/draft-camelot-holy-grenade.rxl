@@ -6,12 +6,12 @@
 <name><completename>Arthur son of Uther Pendragon</completename></name>
 <email>arthur.pendragon@ribose.com</email><uri>http://camelot.gov.example</uri></person></contributor><contributor><role type="publisher"/><organization>
 <name>Internet Engineering Task Force</name>
-<abbreviation>IETF</abbreviation></organization></contributor><version>2018-04-15</version><language>en</language><script>Latn</script><abstract><p>The menagerie of beasts and artefacts depicted in <eref type="inline" bibitemid="RFC8140" citeas="RFC 8140"/> may be usefully supplemented by other renowned figures of Internet and more general lore. This document extends the menagerie to the seminal fable of the "Holy Hand Grenade of Antioch", as depicted in the Monty Python film  <eref type="inline" bibitemid="grail_film" citeas="[1]"><display-text>"Monty Python and the Holy Grail"</display-text></eref>, as well as "Spamalot", the musical inspired by the movie.</p>
+<abbreviation>IETF</abbreviation></organization></contributor><version>2018-04-15</version><language>en</language><script>Latn</script><abstract><p>The menagerie of beasts and artefacts depicted in <eref type="inline" bibitemid="RFC8140" citeas="IETF&#xA0;RFC&#xA0;8140"/> may be usefully supplemented by other renowned figures of Internet and more general lore. This document extends the menagerie to the seminal fable of the "Holy Hand Grenade of Antioch", as depicted in the Monty Python film  <eref type="inline" bibitemid="grail_film" citeas="[1]"><display-text>"Monty Python and the Holy Grail"</display-text></eref>, as well as "Spamalot", the musical inspired by the movie.</p>
 </abstract><status><stage>informational</stage></status><copyright><from>2026</from><owner><organization>
 <name>Internet Engineering Task Force</name>
 <abbreviation>IETF</abbreviation></organization></owner></copyright><relation type="updates">
 <bibitem type="standard" schema-version="v1.5.6">
-  <fetched>2026-07-12</fetched>
+  <fetched>2026-12-31</fetched>
   
 <title type="main">The Arte of ASCII: Or, An True and Accurate Representation of an Menagerie of Thynges Fabulous and Wonderful in Ye Forme of Character</title>
 
@@ -65,15 +65,10 @@
 
     <number>8140</number>
   </series>
-  <series type="stream">
-    
-<title>INDEPENDENT</title>
-
-  </series>
 </bibitem>
 
 </relation><series type="stream">
 <title>independent</title>
 </series><series type="intended">
 <title>informational</title>
-</series><ext><doctype>internet-draft</doctype><flavor>ietf</flavor><area>General</area><area>Operations and Management</area><ipr>trust200902</ipr><sortRefs>true</sortRefs><tocInclude>true</tocInclude><pi><comments>yes</comments><notedraftinprogress>yes</notedraftinprogress><tocinclude>yes</tocinclude><sortrefs>true</sortrefs></pi></ext></bibdata>
+</series><ext><doctype>internet-draft</doctype><flavor>ietf</flavor><area>General</area><area>Operations and Management</area><ipr>trust200902</ipr><pi><comments>yes</comments><notedraftinprogress>yes</notedraftinprogress><tocinclude>yes</tocinclude><sortrefs>true</sortrefs></pi><sortRefs>true</sortRefs><tocInclude>true</tocInclude></ext></bibdata>
